@@ -180,7 +180,7 @@ double calculateTotalRevenue(List<Order> orders) {
   double total = 0.0;
   for (var order in orders) {
     if (order.status != 'Completed') {
-      total += order.totalPrice;
+      total = order.totalPrice;
     }
   }
   return total;
